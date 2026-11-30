@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated": "Mon Nov 23, 2026, 6:02 AM ET",
+  "generated": "Mon Nov 30, 2026, 6:03 AM ET",
   "audience_stale": false,
-  "audience_week": "Nov 16–22, 2026",
-  "audience_week_py": "Nov 17–23, 2025",
-  "audience_ytd": "Jan 1–Nov 22, 2026",
-  "audience_ytd_py": "Jan 1–Nov 23, 2025",
-  "audience_src": "Google Analytics 4 &middot; wk of Nov 16–22",
+  "audience_week": "Nov 23–29, 2026",
+  "audience_week_py": "Nov 23–29, 2025",
+  "audience_ytd": "Jan 1–Nov 29, 2026",
+  "audience_ytd_py": "Jan 1–Nov 29, 2025",
+  "audience_src": "Google Analytics 4 &middot; wk of Nov 23–29",
   "subs_asof": "Aug 31, 2026",
-  "audience_refreshed": "Nov 23, 2026",
+  "audience_refreshed": "Nov 30, 2026",
   "fin_report_label": "September 2026",
   "fin_mo": "Sep 2026",
   "fin_mo_py": "Sep 2025",
@@ -231,209 +231,209 @@
  "audience_rows": [
   {
    "label": "Sessions (visits)",
-   "wk": "307,192",
-   "pywk": "409,526",
+   "wk": "274,702",
+   "pywk": "344,509",
    "wd": {
-    "t": "−25.0%",
+    "t": "−20.3%",
     "d": "down"
    },
-   "ytd": "15,897,754",
-   "pyytd": "18,531,120",
+   "ytd": "16,050,501",
+   "pyytd": "18,967,554",
+   "yd": {
+    "t": "−15.4%",
+    "d": "down"
+   }
+  },
+  {
+   "label": "Unique visitors (users)",
+   "wk": "174,681",
+   "pywk": "228,525",
+   "wd": {
+    "t": "−23.6%",
+    "d": "down"
+   },
+   "ytd": "7,459,825",
+   "pyytd": "8,504,223",
+   "yd": {
+    "t": "−12.3%",
+    "d": "down"
+   }
+  },
+  {
+   "label": "New visitors",
+   "wk": "119,841",
+   "pywk": "145,064",
+   "wd": {
+    "t": "−17.4%",
+    "d": "down"
+   },
+   "ytd": "6,621,987",
+   "pyytd": "7,714,424",
    "yd": {
     "t": "−14.2%",
     "d": "down"
    }
   },
   {
-   "label": "Unique visitors (users)",
-   "wk": "190,049",
-   "pywk": "268,774",
-   "wd": {
-    "t": "−29.3%",
-    "d": "down"
-   },
-   "ytd": "7,321,809",
-   "pyytd": "8,373,064",
-   "yd": {
-    "t": "−12.6%",
-    "d": "down"
-   }
-  },
-  {
-   "label": "New visitors",
-   "wk": "128,678",
-   "pywk": "164,976",
-   "wd": {
-    "t": "−22.0%",
-    "d": "down"
-   },
-   "ytd": "6,503,841",
-   "pyytd": "7,587,059",
-   "yd": {
-    "t": "−14.3%",
-    "d": "down"
-   }
-  },
-  {
    "label": "Repeat visitors (returning)",
-   "wk": "51,246",
-   "pywk": "77,715",
+   "wk": "45,465",
+   "pywk": "69,142",
    "wd": {
-    "t": "−34.1%",
+    "t": "−34.2%",
     "d": "down"
    },
-   "ytd": "1,127,740",
-   "pyytd": "1,403,013",
+   "ytd": "1,140,044",
+   "pyytd": "1,427,606",
    "yd": {
-    "t": "−19.6%",
+    "t": "−20.1%",
     "d": "down"
    }
   },
   {
    "label": "Repeat visits (returning sessions)",
-   "wk": "154,668",
-   "pywk": "188,279",
+   "wk": "135,084",
+   "pywk": "160,403",
    "wd": {
-    "t": "−17.9%",
+    "t": "−15.8%",
     "d": "down"
    },
-   "ytd": "7,777,736",
-   "pyytd": "9,123,988",
+   "ytd": "7,909,383",
+   "pyytd": "9,302,383",
    "yd": {
-    "t": "−14.8%",
+    "t": "−15.0%",
     "d": "down"
    }
   },
   {
    "label": "Repeat-visit share",
-   "wk": "50.3%",
-   "pywk": "46.0%",
+   "wk": "49.2%",
+   "pywk": "46.6%",
    "wd": {
-    "t": "+4.4 pts",
+    "t": "+2.6 pts",
     "d": "up"
    },
-   "ytd": "48.9%",
-   "pyytd": "49.2%",
+   "ytd": "49.3%",
+   "pyytd": "49.0%",
    "yd": {
-    "t": "−0.3 pts",
-    "d": "down"
+    "t": "+0.2 pts",
+    "d": "up"
    }
   },
   {
    "label": "Page views",
-   "wk": "461,442",
-   "pywk": "598,230",
+   "wk": "418,375",
+   "pywk": "510,389",
    "wd": {
-    "t": "−22.9%",
+    "t": "−18.0%",
     "d": "down"
    },
-   "ytd": "23,050,950",
-   "pyytd": "28,055,301",
+   "ytd": "23,460,418",
+   "pyytd": "28,494,212",
    "yd": {
-    "t": "−17.8%",
+    "t": "−17.7%",
     "d": "down"
    }
   },
   {
    "label": "Pages / session",
-   "wk": "1.50",
-   "pywk": "1.46",
+   "wk": "1.52",
+   "pywk": "1.48",
    "wd": {
     "t": "+2.8%",
     "d": "up"
    },
-   "ytd": "1.45",
-   "pyytd": "1.51",
+   "ytd": "1.46",
+   "pyytd": "1.50",
    "yd": {
-    "t": "−4.2%",
+    "t": "−2.7%",
     "d": "down"
    }
   },
   {
    "label": "Engaged sessions",
-   "wk": "198,448",
-   "pywk": "286,098",
+   "wk": "183,583",
+   "pywk": "243,367",
    "wd": {
-    "t": "−30.6%",
+    "t": "−24.6%",
     "d": "down"
    },
-   "ytd": "11,084,624",
-   "pyytd": "13,943,814",
+   "ytd": "11,178,194",
+   "pyytd": "14,196,346",
    "yd": {
-    "t": "−20.5%",
+    "t": "−21.3%",
     "d": "down"
    }
   },
   {
    "label": "Engagement rate",
-   "wk": "64.6%",
-   "pywk": "69.9%",
+   "wk": "66.8%",
+   "pywk": "70.6%",
    "wd": {
-    "t": "−5.3 pts",
+    "t": "−3.8 pts",
     "d": "down"
    },
-   "ytd": "69.7%",
-   "pyytd": "75.2%",
+   "ytd": "69.6%",
+   "pyytd": "74.8%",
    "yd": {
-    "t": "−5.5 pts",
+    "t": "−5.2 pts",
     "d": "down"
    }
   },
   {
    "label": "Avg. session duration",
-   "wk": "2:19",
-   "pywk": "2:26",
+   "wk": "2:11",
+   "pywk": "2:28",
    "wd": {
-    "t": "−4.6%",
+    "t": "−11.6%",
     "d": "down"
    },
-   "ytd": "2:19",
-   "pyytd": "2:49",
+   "ytd": "2:20",
+   "pyytd": "2:47",
    "yd": {
-    "t": "−17.6%",
+    "t": "−16.3%",
     "d": "down"
    }
   }
  ],
- "audience_note": "<b>Sharp pullback vs. a much stronger comparable week:</b> sessions, users, and engaged sessions were all down double digits versus last year this week (sessions −25.0%, users −29.3%, engaged sessions −30.6%). Pages/session improved slightly to <b>1.50</b> (+2.8% YoY), and repeat-visit share actually rose to <b>50.3%</b> (from 46.0% a year ago) as new-visitor traffic fell faster than repeat traffic. YTD the softness remains broad-based: sessions −14.2%, engagement rate down 5.5 pts, and session duration down 17.6% YoY, with repeat-visit share YTD essentially flat versus last year (48.9% vs 49.2%).",
+ "audience_note": "<b>Continued YoY softness, though a bit smaller than last week:</b> sessions, users, and engaged sessions were all down double digits versus the same week last year (sessions −20.3%, users −23.6%, engaged sessions −24.6%). Pages/session improved to <b>1.52</b> (+2.8% YoY), and repeat-visit share rose to <b>49.2%</b> (from 46.6% a year ago) as new-visitor traffic fell faster than repeat traffic. YTD the softness remains broad-based: sessions −15.4%, engagement rate down 5.2 pts, and session duration down 16.3% YoY, with repeat-visit share YTD essentially flat versus last year (49.3% vs 49.0%).",
  "channels": [
   {
    "name": "Organic Search",
-   "wk": "120,296 &middot; 38.2%",
-   "ytd": "6,249,393 &middot; 39.9%"
+   "wk": "111,871 &middot; 39.7%",
+   "ytd": "6,348,507 &middot; 39.9%"
   },
   {
    "name": "Direct",
-   "wk": "98,696 &middot; 31.4%",
-   "ytd": "4,407,980 &middot; 28.1%"
+   "wk": "93,848 &middot; 33.3%",
+   "ytd": "4,485,126 &middot; 28.2%"
   },
   {
    "name": "Organic Social",
-   "wk": "22,066 &middot; 7.0%",
-   "ytd": "1,350,744 &middot; 8.6%"
+   "wk": "13,501 &middot; 4.8%",
+   "ytd": "1,364,642 &middot; 8.6%"
   },
   {
    "name": "Referral",
-   "wk": "15,690 &middot; 5.0%",
-   "ytd": "593,222 &middot; 3.8%"
+   "wk": "13,611 &middot; 4.8%",
+   "ytd": "603,223 &middot; 3.8%"
   },
   {
    "name": "Email / Newsletter",
-   "wk": "6,745 &middot; 2.1%",
-   "ytd": "509,814 &middot; 3.3%"
+   "wk": "6,431 &middot; 2.3%",
+   "ytd": "517,421 &middot; 3.2%"
   },
   {
    "name": "Unassigned (untagged)",
-   "wk": "44,701 &middot; 14.2%",
-   "ytd": "2,517,849 &middot; 16.1%"
+   "wk": "37,102 &middot; 13.2%",
+   "ytd": "2,560,125 &middot; 16.1%"
   },
   {
    "name": "Other (paid, push, cross-network)",
-   "wk": "6,345 &middot; 2.0%",
-   "ytd": "45,914 &middot; 0.3%"
+   "wk": "5,750 &middot; 2.0%",
+   "ytd": "50,779 &middot; 0.3%"
   }
  ],
- "channels_note": "<b>Watch:</b> Email/newsletter drives roughly 2-3% of sessions (the top-of-funnel capture gap); \"Unassigned\" is 14.2% of weekly traffic and 16.1% YTD, a UTM/tagging-hygiene gap that weakens attribution.",
+ "channels_note": "<b>Watch:</b> Email/newsletter drives roughly 2-3% of sessions (the top-of-funnel capture gap); \"Unassigned\" is 13.2% of weekly traffic and 16.1% YTD, a UTM/tagging-hygiene gap that weakens attribution.",
  "subs_rows": [
   {
    "label": "Active subscriptions <span style='font-weight:400;color:#888'>(all access types)</span>",
